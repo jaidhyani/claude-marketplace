@@ -13,12 +13,12 @@ TIMESTAMP_FILE="/tmp/claude-timestamp-${SESSION_ID}.txt"
 
 if [ "$EVENT_TYPE" = "stop" ]; then
     # Record when Claude finished responding
-    date '+%Y-%m-%d %H:%M:%S %Z' > "$TIMESTAMP_FILE"
+    date '+%A %Y-%m-%d %H:%M:%S %Z' > "$TIMESTAMP_FILE"
     exit 0
 fi
 
 if [ "$EVENT_TYPE" = "submit" ]; then
-    NOW=$(date '+%Y-%m-%d %H:%M:%S %Z')
+    NOW=$(date '+%A %Y-%m-%d %H:%M:%S %Z')
 
     if [ -f "$TIMESTAMP_FILE" ]; then
         LAST_RESPONSE=$(cat "$TIMESTAMP_FILE")
