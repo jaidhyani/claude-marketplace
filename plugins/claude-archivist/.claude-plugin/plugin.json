@@ -1,6 +1,6 @@
 {
   "name": "claude-archivist",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Back up session transcripts to ~/.claude-archive/",
   "author": {
     "name": "Jai"
